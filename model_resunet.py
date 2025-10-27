@@ -7,10 +7,10 @@ Created on Thu Jun 18 00:14:37 2020
 
 ################################## LIBRARIES ##################################
 
-from tensorflow.keras.layers import Conv2D, BatchNormalization, Activation, Add, Conv2DTranspose, concatenate, Lambda, UpSampling2D
-from tensorflow.keras import Model, Input
+from keras.layers import Conv2D, BatchNormalization, Activation, Add, Conv2DTranspose, concatenate, Lambda, UpSampling2D
+from keras import Model, Input
 from contextlib import redirect_stdout
-import tensorflow as tf
+import keras as tf
 
 
 ############################# CONVOLUTIONAL BLOCK #############################
